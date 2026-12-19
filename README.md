@@ -29,3 +29,7 @@ v1.0.0 是工具箱的首个正式发布版本。这是一个面向 Windows 10 /
 | 设置 | 浅色 / 深色主题切换，配置保存在 `%APPDATA%\工具箱\toolbox.ini` |
 | 关于 | 版本号、构建配置、工具清单与免责声明 |
 
+## 许可
+
+本项目采用 [GNU General Public License v3.0](LICENSE)（GPL-3.0-or-later）许可，© 2026 aliex9527。
+
