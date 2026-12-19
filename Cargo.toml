@@ -1,0 +1,36 @@
+[package]
+name = "toolbox-rs"
+version = "1.0.0"
+edition = "2024"
+description = "工具箱：Windows 单文件桌面工具箱"
+authors = ["aliex9527"]
+license = "GPL-3.0-or-later"
+publish = false
+
+[[bin]]
+name = "Toolbox"
+path = "src/main.rs"
+
+[[bin]]
+name = "embed_icon"
+path = "tools/embed_icon.rs"
+
+[[bin]]
+name = "win_probe"
+path = "tools/win_probe.rs"
+
+[dependencies]
+chrono = "0.4.46"
+eframe = { version = "0.38.0", default-features = false, features = ["glow", "default_fonts"] }
+egui = "0.38.0"
+# 纯 Rust 哈希实现，不引入需要 C 编译的依赖
+md-5 = "0.10.6"
+sha1 = "0.10.6"
+sha2 = "0.10.9"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+panic = "abort"
+strip = true
